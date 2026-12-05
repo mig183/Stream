@@ -2,6 +2,7 @@ export const misPeliculas = {
     92321: {
          name: "Luciernagas",
          videoUrl: '<iframe src="https://www.tokyvideo.com/es/embed/92321" frameborder="0" width="640" height="360" scrolling="no" allowfullscreen webkitallowfullscreen mozallowfullscreen allowtransparency style="display:block;max-width:100%;margin:0 auto 10px"></iframe>'
+     },
     667520: {
          name: "Amor de gata",
          videoUrl: "https://old.bitchute.com/api/beta9/embed/YDG5zDzxFGKT/?videoID=YDG5zDzxFGKT&startTime=0&autoPlay=false&theaterMode=false&showAds=true&embedMode=false&rel=0"
